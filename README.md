@@ -10,7 +10,7 @@ I'm a **Full Stack Developer** with a backend-first mindset, based in **Perambur
 
 - 💼 Currently at **Sri Hema Infotech**
 - 🌱 Always learning, always shipping
-- 😇 **🌱 Open to learning new things | Curious mind**
+- 💚 **Open to learning new things | Curious mind**
 
 ---
 
