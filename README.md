@@ -126,11 +126,12 @@ A full-stack admin panel for managing and monitoring the Nexus SMS API, powered 
 
 | Area | Technologies |
 |------|-------------|
-| **Languages** | TypeScript, JavaScript, PHP |
-| **Frontend** | React, Vite, HTML/CSS |
-| **Backend** | Node.js, Express, PHP |
-| **Databases** | SQLite |
-| **Tools** | VS Code, Git, npm, Composer |
+| **Languages** | TypeScript, JavaScript, PHP, C++, GDScript |
+| **Frontend** | React, Vite, Next.js, HTML/CSS |
+| **Backend** | Laravel, PHP, Node.js, Express, REST APIs |
+| **Databases** | MySQL, SQLite |
+| **Game Dev** | Godot, GDScript |
+| **Tools** | VS Code, Git, GitHub Actions, npm, Composer |
 
 ---
 
